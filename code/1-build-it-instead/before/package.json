@@ -1,0 +1,14 @@
+{
+  "name": "deadlines",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node deadlines.js",
+    "prove": "node prove.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "d3-time": "^3.1.1"
+  }
+}

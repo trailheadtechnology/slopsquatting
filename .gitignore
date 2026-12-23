@@ -1,0 +1,23 @@
+# Slide decks: publish slides.pdf, keep the .pptx source out of the repo
+*.pptx
+~$*
+
+# Private talk files
+/build.py
+/outline.md
+/demo-notes.md
+*.local.md
+
+# Dependencies. Lockfiles are committed on purpose.
+node_modules/
+
+# npm logs
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Files the demos generate
+report.txt
